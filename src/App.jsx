@@ -24,7 +24,7 @@ function App() {
 
           <p className="hero-text">
             協助個人與企業善用數位科技、資料分析與生成式 AI，
-            提升工作效率，建立可持續成長的數位能力。
+            提升工作效率，建立可持續成長的數位能力。🦊
           </p>
 
           <div className="hero-actions">
